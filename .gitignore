@@ -1,0 +1,4 @@
+*.pyc
+__pycache__/
+simulation/src/fslbm
+simulation/src/libgeom.so

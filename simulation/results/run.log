@@ -1,0 +1,444 @@
+# case cases/b200.bin: 112x64x86 = 616 kcells, dx=2.0000 mm, org=(-111.000 -6.000 -85.000), walls=29788
+# initial liquid volume 1525.736 cm3, memory 139 MB
+# omega=837.7580 rad/s (8000.0 rpm), dt=4.794626e-06 s (0.230 deg/step), nu=1.000e-06 m2/s, cs=0.120, threads=2
+# blade box x[40..71] y[4..13] z[27..58] = 10240 points
+# solid cells 371229 (static 500, blade voxels 110), blocked blade links 0, 60.2% solid
+# blocked links per cell:
+# fully isolated fluid cells: 0
+# liquid volume after blade setup: 1524.856 cm3 (189351 liq, 5024 iface cells)
+#    step        t(s)    rev      ke(mJ)  umax(m/s)   vol(cm3)   torque(Nm)  power(W)   ms/step
+     200    0.000959   0.13    233.7226   19.0400   1524.788     -2.59432   2173.41    63.19   ifc=5024
+#   rho[0.9933 1.0055]  torque rotor -2.5943 Nm  static walls 0.2944 Nm  L_y -0.001258 kg m2/s  mass lost 2.6409 gained 1.6320 cm3
+     400    0.001918   0.26    331.9351   18.9968   1524.834     -1.86900   1565.77    61.93   ifc=5024
+#   rho[0.9948 1.0071]  torque rotor -1.8690 Nm  static walls -0.2828 Nm  L_y -0.002068 kg m2/s  mass lost 4.3853 gained 3.4080 cm3
+# snapshot run/snap_000500.bin (t=0.002397, angle 115.07 deg)
+     600    0.002877   0.38    420.3731   18.3623   1524.790     -3.24304   2716.89    60.36   ifc=5024
+#   rho[0.9933 1.0049]  torque rotor -3.2430 Nm  static walls -1.0216 Nm  L_y -0.002864 kg m2/s  mass lost 6.1614 gained 5.1360 cm3
+     800    0.003836   0.51    490.4232   19.0812   1524.883     -3.03353   2541.37    59.78   ifc=5024
+#   rho[0.9936 1.0082]  torque rotor -3.0335 Nm  static walls -1.4042 Nm  L_y -0.003627 kg m2/s  mass lost 7.8895 gained 6.9280 cm3
+    1000    0.004795   0.64    593.6556   21.1081   1524.877     -2.91308   2440.45    59.15   ifc=5024
+#   rho[0.9919 1.0061]  torque rotor -2.9131 Nm  static walls -0.7425 Nm  L_y -0.004382 kg m2/s  mass lost 9.6495 gained 8.6720 cm3
+# snapshot run/snap_001000.bin (t=0.004795, angle 230.14 deg)
+    1200    0.005754   0.77    672.6525   19.5615   1524.863     -4.05707   3398.85    58.70   ifc=5024
+#   rho[0.9944 1.0049]  torque rotor -4.0571 Nm  static walls 1.0602 Nm  L_y -0.005058 kg m2/s  mass lost 11.3617 gained 10.3840 cm3
+    1400    0.006712   0.89    775.4042   19.8233   1524.868     -0.66102    553.78    58.73   ifc=5024
+#   rho[0.9940 1.0046]  torque rotor -0.6610 Nm  static walls -0.0950 Nm  L_y -0.005825 kg m2/s  mass lost 13.1538 gained 12.1600 cm3
+# snapshot run/snap_001500.bin (t=0.007192, angle 345.21 deg)
+    1600    0.007671   1.02    846.3512   18.5204   1524.944     -1.23687   1036.20    59.20   ifc=5024
+#   rho[0.9959 1.0047]  torque rotor -1.2369 Nm  static walls 0.5314 Nm  L_y -0.006507 kg m2/s  mass lost 14.8499 gained 13.9040 cm3
+    1800    0.008630   1.15    922.0879   19.6100   1524.890     -1.66594   1395.65    59.10   ifc=5024
+#   rho[0.9932 1.0062]  torque rotor -1.6659 Nm  static walls -1.0288 Nm  L_y -0.007246 kg m2/s  mass lost 16.6580 gained 15.6640 cm3
+    2000    0.009589   1.28    958.5692   18.7476   1524.906     -2.02218   1694.09    60.41   ifc=5024
+#   rho[0.9956 1.0059]  torque rotor -2.0222 Nm  static walls -0.6853 Nm  L_y -0.007932 kg m2/s  mass lost 18.4021 gained 17.4240 cm3
+# snapshot run/snap_002000.bin (t=0.009589, angle 460.28 deg)
+    2200    0.010548   1.41   1019.2104   20.5732   1524.895     -3.27093   2740.25    60.71   ifc=5024
+#   rho[0.9933 1.0075]  torque rotor -3.2709 Nm  static walls 0.9678 Nm  L_y -0.008680 kg m2/s  mass lost 20.1783 gained 19.1520 cm3
+    2400    0.011507   1.53   1055.1484   19.0463   1524.968     -1.67911   1406.69    60.87   ifc=5024
+#   rho[0.9941 1.0080]  torque rotor -1.6791 Nm  static walls 0.8849 Nm  L_y -0.009347 kg m2/s  mass lost 21.8584 gained 20.9120 cm3
+# snapshot run/snap_002500.bin (t=0.011987, angle 575.36 deg)
+    2600    0.012466   1.66   1115.6081   18.4388   1524.835     -0.70855    593.59    61.24   ifc=5024
+#   rho[0.9919 1.0055]  torque rotor -0.7085 Nm  static walls 2.0774 Nm  L_y -0.010069 kg m2/s  mass lost 23.7146 gained 22.6400 cm3
+    2800    0.013425   1.79   1148.4400   19.4093   1525.000     -2.80644   2351.12    61.01   ifc=5024
+#   rho[0.9948 1.0090]  torque rotor -2.8064 Nm  static walls -1.2736 Nm  L_y -0.010730 kg m2/s  mass lost 25.3627 gained 24.4320 cm3
+    3000    0.014384   1.92   1196.4392   20.1807   1524.917     -3.21905   2696.78    61.51   ifc=5024
+#   rho[0.9938 1.0128]  torque rotor -3.2190 Nm  static walls -1.2441 Nm  L_y -0.011425 kg m2/s  mass lost 27.2189 gained 26.1600 cm3
+# snapshot run/snap_003000.bin (t=0.014384, angle 690.43 deg)
+    3200    0.015343   2.05   1229.3151   20.5159   1525.021     -4.13414   3463.41    62.62   ifc=5024
+#   rho[0.9943 1.0102]  torque rotor -4.1341 Nm  static walls -0.0211 Nm  L_y -0.012061 kg m2/s  mass lost 28.9148 gained 27.9040 cm3
+    3400    0.016302   2.17   1275.5521   19.6771   1525.128     -1.27620   1069.14    65.76   ifc=5024
+#   rho[0.9920 1.0098]  torque rotor -1.2762 Nm  static walls 1.0623 Nm  L_y -0.012764 kg m2/s  mass lost 30.6593 gained 29.6480 cm3
+# snapshot run/snap_003500.bin (t=0.016781, angle 805.50 deg)
+    3600    0.017261   2.30   1306.4031   19.5607   1525.229     -2.70860   2269.15    68.42   ifc=5024
+#   rho[0.9940 1.0158]  torque rotor -2.7086 Nm  static walls 0.4279 Nm  L_y -0.013389 kg m2/s  mass lost 32.4193 gained 31.3920 cm3
+    3800    0.018220   2.43   1352.5375   19.1808   1525.378     -2.87737   2410.54    70.58   ifc=5024
+#   rho[0.9930 1.0102]  torque rotor -2.8774 Nm  static walls -0.7391 Nm  L_y -0.014068 kg m2/s  mass lost 34.1958 gained 33.2160 cm3
+    4000    0.019179   2.56   1384.4190   18.1295   1525.445     -2.72040   2279.04    73.19   ifc=5024
+#   rho[0.9933 1.0082]  torque rotor -2.7204 Nm  static walls 2.5439 Nm  L_y -0.014702 kg m2/s  mass lost 35.9077 gained 34.8960 cm3
+# snapshot run/snap_004000.bin (t=0.019179, angle 920.57 deg)
+    4200    0.020137   2.68   1425.8475   19.1910   1525.587     -2.22473   1863.79    75.87   ifc=5024
+#   rho[0.9937 1.0067]  torque rotor -2.2247 Nm  static walls 0.5184 Nm  L_y -0.015376 kg m2/s  mass lost 37.7002 gained 36.6880 cm3
+    4400    0.021096   2.81   1449.0309   19.4915   1525.745     -3.81064   3192.39    77.57   ifc=5024
+#   rho[0.9952 1.0039]  torque rotor -3.8106 Nm  static walls 0.9684 Nm  L_y -0.016003 kg m2/s  mass lost 39.4122 gained 38.4320 cm3
+# snapshot run/snap_004500.bin (t=0.021576, angle 1035.64 deg)
+    4600    0.022055   2.94   1478.1187   19.2518   1525.815     -3.75010   3141.67    79.17   ifc=5024
+#   rho[0.9934 1.0060]  torque rotor -3.7501 Nm  static walls 1.0020 Nm  L_y -0.016641 kg m2/s  mass lost 41.1726 gained 40.1440 cm3
+    4800    0.023014   3.07   1509.4066   20.4705   1525.897     -3.93451   3296.17    80.46   ifc=5024
+#   rho[0.9925 1.0104]  torque rotor -3.9345 Nm  static walls 1.8842 Nm  L_y -0.017280 kg m2/s  mass lost 42.9648 gained 41.8880 cm3
+    5000    0.023973   3.20   1539.4792   19.3779   1526.011     -2.52525   2115.55    80.05   ifc=5024
+#   rho[0.9934 1.0131]  torque rotor -2.5253 Nm  static walls 0.5917 Nm  L_y -0.017935 kg m2/s  mass lost 44.7252 gained 43.6160 cm3
+# snapshot run/snap_005000.bin (t=0.023973, angle 1150.71 deg)
+    5200    0.024932   3.32   1558.7398   18.5955   1526.182     -0.65186    546.10    79.36   ifc=5024
+#   rho[0.9950 1.0043]  torque rotor -0.6519 Nm  static walls -0.9291 Nm  L_y -0.018539 kg m2/s  mass lost 46.4537 gained 45.4080 cm3
+    5400    0.025891   3.45   1585.8221   19.6547   1526.384     -0.99785    835.96    78.62   ifc=5024
+#   rho[0.9930 1.0050]  torque rotor -0.9979 Nm  static walls 1.0921 Nm  L_y -0.019170 kg m2/s  mass lost 48.1659 gained 47.2000 cm3
+# snapshot run/snap_005500.bin (t=0.026370, angle 1265.78 deg)
+    5600    0.026850   3.58   1606.1071   19.8796   1526.508     -2.34818   1967.21    77.95   ifc=5024
+#   rho[0.9941 1.0040]  torque rotor -2.3482 Nm  static walls -1.3346 Nm  L_y -0.019753 kg m2/s  mass lost 49.9262 gained 48.9600 cm3
+    5800    0.027809   3.71   1628.9800   20.2297   1526.603     -2.78271   2331.24    77.37   ifc=5024
+#   rho[0.9927 1.0086]  torque rotor -2.7827 Nm  static walls 1.2018 Nm  L_y -0.020357 kg m2/s  mass lost 51.6864 gained 50.7040 cm3
+    6000    0.028768   3.84   1641.2082   18.7210   1526.693     -1.57021   1315.46    76.76   ifc=5024
+#   rho[0.9939 1.0040]  torque rotor -1.5702 Nm  static walls 1.1007 Nm  L_y -0.020927 kg m2/s  mass lost 53.3828 gained 52.4000 cm3
+# snapshot run/snap_006000.bin (t=0.028768, angle 1380.85 deg)
+    6200    0.029727   3.96   1667.6398   19.1960   1526.784     -0.14824    124.19    76.29   ifc=5024
+#   rho[0.9935 1.0040]  torque rotor -0.1482 Nm  static walls 0.5875 Nm  L_y -0.021515 kg m2/s  mass lost 55.1907 gained 54.1920 cm3
+    6400    0.030686   4.09   1677.5842   19.3549   1526.884     -3.18759   2670.43    75.78   ifc=5024
+#   rho[0.9917 1.0123]  torque rotor -3.1876 Nm  static walls 1.9260 Nm  L_y -0.022061 kg m2/s  mass lost 56.9031 gained 55.9040 cm3
+# snapshot run/snap_006500.bin (t=0.031165, angle 1495.92 deg)
+    6600    0.031645   4.22   1700.2749   19.5632   1526.968     -2.20927   1850.83    75.26   ifc=5024
+#   rho[0.9907 1.0056]  torque rotor -2.2093 Nm  static walls -0.7506 Nm  L_y -0.022623 kg m2/s  mass lost 58.6954 gained 57.6960 cm3
+    6800    0.032603   4.35   1712.8097   20.0044   1526.984     -0.86481    724.51    74.70   ifc=5024
+#   rho[0.9941 1.0099]  torque rotor -0.8648 Nm  static walls 0.2723 Nm  L_y -0.023155 kg m2/s  mass lost 60.4237 gained 59.3600 cm3
+    7000    0.033562   4.47   1734.4574   20.4813   1527.144     -1.58830   1330.61    74.20   ifc=5024
+#   rho[0.9953 1.0061]  torque rotor -1.5883 Nm  static walls 0.5363 Nm  L_y -0.023718 kg m2/s  mass lost 62.2160 gained 61.2160 cm3
+# snapshot run/snap_007000.bin (t=0.033562, angle 1610.99 deg)
+    7200    0.034521   4.60   1746.9231   19.2356   1527.183     -7.21314   6042.87    73.74   ifc=5024
+#   rho[0.9922 1.0125]  torque rotor -7.2131 Nm  static walls -0.0455 Nm  L_y -0.024215 kg m2/s  mass lost 63.9921 gained 62.9600 cm3
+    7400    0.035480   4.73   1765.5264   18.0250   1527.284     -5.59496   4687.22    73.40   ifc=5024
+#   rho[0.9949 1.0073]  torque rotor -5.5950 Nm  static walls 1.2477 Nm  L_y -0.024752 kg m2/s  mass lost 65.7045 gained 64.7040 cm3
+# snapshot run/snap_007500.bin (t=0.035960, angle 1726.07 deg)
+    7600    0.036439   4.86   1781.6611   18.6974   1527.333     -1.38735   1162.27    73.05   ifc=5024
+#   rho[0.9942 1.0069]  torque rotor -1.3874 Nm  static walls 0.0275 Nm  L_y -0.025287 kg m2/s  mass lost 67.4487 gained 66.4160 cm3
+    7800    0.037398   4.99   1791.6525   19.8260   1527.470     -4.21122   3527.98    72.69   ifc=5024
+#   rho[0.9946 1.0049]  torque rotor -4.2112 Nm  static walls 0.3098 Nm  L_y -0.025803 kg m2/s  mass lost 69.1769 gained 68.2080 cm3
+    8000    0.038357   5.11   1814.5419   20.6965   1527.445     -2.55490   2140.39    72.36   ifc=5024
+#   rho[0.9945 1.0076]  torque rotor -2.5549 Nm  static walls 1.6672 Nm  L_y -0.026337 kg m2/s  mass lost 70.9531 gained 69.9040 cm3
+# snapshot run/snap_008000.bin (t=0.038357, angle 1841.14 deg)
+    8200    0.039316   5.24   1823.8406   18.7366   1527.582     -3.12199   2615.47    72.03   ifc=5024
+#   rho[0.9940 1.0082]  torque rotor -3.1220 Nm  static walls -0.5731 Nm  L_y -0.026841 kg m2/s  mass lost 72.6975 gained 71.7280 cm3
+    8400    0.040275   5.37   1841.1303   18.9575   1527.604     -1.79267   1501.82    71.83   ifc=5024
+#   rho[0.9947 1.0056]  torque rotor -1.7927 Nm  static walls 0.2502 Nm  L_y -0.027354 kg m2/s  mass lost 74.4736 gained 73.4560 cm3
+# snapshot run/snap_008500.bin (t=0.040754, angle 1956.21 deg)
+    8600    0.041234   5.50   1846.4331   18.6963   1527.667     -2.09710   1756.86    71.74   ifc=5024
+#   rho[0.9925 1.0053]  torque rotor -2.0971 Nm  static walls -1.3901 Nm  L_y -0.027835 kg m2/s  mass lost 76.2019 gained 75.2000 cm3
+    8800    0.042193   5.63   1875.3635   19.4192   1527.733     -2.83381   2374.05    71.52   ifc=5024
+#   rho[0.9933 1.0099]  torque rotor -2.8338 Nm  static walls -0.5774 Nm  L_y -0.028357 kg m2/s  mass lost 77.9301 gained 76.9440 cm3
+    9000    0.043152   5.75   1877.5755   19.5287   1527.767     -2.22854   1866.98    71.72   ifc=5024
+#   rho[0.9935 1.0123]  torque rotor -2.2285 Nm  static walls 2.5430 Nm  L_y -0.028835 kg m2/s  mass lost 79.7065 gained 78.6880 cm3
+# snapshot run/snap_009000.bin (t=0.043152, angle 2071.28 deg)
+    9200    0.044111   5.88   1898.6341   20.1546   1527.791     -1.86932   1566.04    71.49   ifc=5024
+#   rho[0.9939 1.0060]  torque rotor -1.8693 Nm  static walls 1.0999 Nm  L_y -0.029322 kg m2/s  mass lost 81.4666 gained 80.4160 cm3
+    9400    0.045069   6.01   1905.1435   19.4154   1527.916     -2.68847   2252.29    71.31   ifc=5024
+#   rho[0.9932 1.0045]  torque rotor -2.6885 Nm  static walls 2.2949 Nm  L_y -0.029787 kg m2/s  mass lost 83.1949 gained 82.2240 cm3
+# snapshot run/snap_009500.bin (t=0.045549, angle 2186.35 deg)
+    9600    0.046028   6.14   1930.9273   19.1656   1527.974     -0.61835    518.03    71.13   ifc=5024
+#   rho[0.9918 1.0074]  torque rotor -0.6184 Nm  static walls 0.0326 Nm  L_y -0.030305 kg m2/s  mass lost 84.9391 gained 83.9680 cm3
+    9800    0.046987   6.26   1929.9064   18.2348   1528.015     -1.96654   1647.48    70.98   ifc=5024
+#   rho[0.9943 1.0034]  torque rotor -1.9665 Nm  static walls 1.7763 Nm  L_y -0.030731 kg m2/s  mass lost 86.6673 gained 85.6800 cm3
+   10000    0.047946   6.39   1953.3554   20.3682   1528.030     -2.68692   2250.99    70.81   ifc=5024
+#   rho[0.9929 1.0096]  torque rotor -2.6869 Nm  static walls 0.3705 Nm  L_y -0.031223 kg m2/s  mass lost 88.4916 gained 87.4720 cm3
+# snapshot run/snap_010000.bin (t=0.047946, angle 2301.42 deg)
+   10200    0.048905   6.52   1957.6902   19.3787   1528.141     -2.83848   2377.96    70.75   ifc=5024
+#   rho[0.9952 1.0085]  torque rotor -2.8385 Nm  static walls 0.6247 Nm  L_y -0.031640 kg m2/s  mass lost 90.1879 gained 89.2320 cm3
+   10400    0.049864   6.65   1977.2676   21.1224   1528.135     -3.34129   2799.19    70.54   ifc=5024
+#   rho[0.9921 1.0068]  torque rotor -3.3413 Nm  static walls 1.9734 Nm  L_y -0.032109 kg m2/s  mass lost 91.9801 gained 90.9600 cm3
+# snapshot run/snap_010500.bin (t=0.050344, angle 2416.49 deg)
+   10600    0.050823   6.78   1977.0551   19.5494   1528.246     -3.15696   2644.77    70.32   ifc=5024
+#   rho[0.9935 1.0055]  torque rotor -3.1570 Nm  static walls -0.4006 Nm  L_y -0.032513 kg m2/s  mass lost 93.6764 gained 92.7200 cm3
+   10800    0.051782   6.90   1996.5933   19.7129   1528.210     -1.81759   1522.70    70.07   ifc=5024
+#   rho[0.9931 1.0091]  torque rotor -1.8176 Nm  static walls -0.2172 Nm  L_y -0.032961 kg m2/s  mass lost 95.4685 gained 94.4320 cm3
+   11000    0.052741   7.03   1997.2847   18.4278   1528.336     -3.14880   2637.93    69.97   ifc=5024
+#   rho[0.9946 1.0046]  torque rotor -3.1488 Nm  static walls -0.2614 Nm  L_y -0.033350 kg m2/s  mass lost 97.1808 gained 96.2240 cm3
+# snapshot run/snap_011000.bin (t=0.052741, angle 2531.56 deg)
+   11200    0.053700   7.16   2016.2125   20.0165   1528.313     -3.26551   2735.71    69.77   ifc=5024
+#   rho[0.9944 1.0139]  torque rotor -3.2655 Nm  static walls 2.0272 Nm  L_y -0.033779 kg m2/s  mass lost 98.9891 gained 97.9520 cm3
+   11400    0.054659   7.29   2011.3129   18.7622   1528.426     -3.75927   3149.36    69.58   ifc=5024
+#   rho[0.9939 1.0051]  torque rotor -3.7593 Nm  static walls 1.0193 Nm  L_y -0.034135 kg m2/s  mass lost 100.6535 gained 99.6960 cm3
+# snapshot run/snap_011500.bin (t=0.055138, angle 2646.63 deg)
+   11600    0.055618   7.42   2028.8312   20.3379   1528.362     -5.42792   4547.28    69.40   ifc=5024
+#   rho[0.9941 1.0048]  torque rotor -5.4279 Nm  static walls 0.5070 Nm  L_y -0.034542 kg m2/s  mass lost 102.5418 gained 101.4720 cm3
+   11800    0.056577   7.54   2028.8061   18.9937   1528.536     -4.03908   3383.77    69.25   ifc=5024
+#   rho[0.9940 1.0038]  torque rotor -4.0391 Nm  static walls 2.1346 Nm  L_y -0.034926 kg m2/s  mass lost 104.1740 gained 103.2320 cm3
+   12000    0.057536   7.67   2044.0744   20.6304   1528.494     -1.76384   1477.67    69.09   ifc=5024
+#   rho[0.9923 1.0041]  torque rotor -1.7638 Nm  static walls 1.0630 Nm  L_y -0.035333 kg m2/s  mass lost 105.9983 gained 104.9760 cm3
+# snapshot run/snap_012000.bin (t=0.057536, angle 2761.70 deg)
+   12200    0.058494   7.80   2043.1755   19.8751   1528.488     -2.68372   2248.31    69.06   ifc=5024
+#   rho[0.9950 1.0073]  torque rotor -2.6837 Nm  static walls 1.6971 Nm  L_y -0.035667 kg m2/s  mass lost 107.7424 gained 106.6880 cm3
+   12400    0.059453   7.93   2057.5438   18.5243   1528.604     -4.85566   4067.87    68.96   ifc=5024
+#   rho[0.9928 1.0072]  torque rotor -4.8557 Nm  static walls 0.3942 Nm  L_y -0.036063 kg m2/s  mass lost 109.4867 gained 108.5120 cm3
+# snapshot run/snap_012500.bin (t=0.059933, angle 2876.78 deg)
+   12600    0.060412   8.05   2059.3984   18.3677   1528.625     -1.41161   1182.59    68.87   ifc=5024
+#   rho[0.9945 1.0048]  torque rotor -1.4116 Nm  static walls 1.6300 Nm  L_y -0.036405 kg m2/s  mass lost 111.1987 gained 110.2240 cm3
+   12800    0.061371   8.18   2071.6745   20.0031   1528.633     -2.38804   2000.60    68.86   ifc=5024
+#   rho[0.9931 1.0095]  torque rotor -2.3880 Nm  static walls -0.1483 Nm  L_y -0.036774 kg m2/s  mass lost 112.9912 gained 112.0000 cm3
+   13000    0.062330   8.31   2072.7131   20.1224   1528.651     -1.40429   1176.46    68.80   ifc=5024
+#   rho[0.9935 1.0061]  torque rotor -1.4043 Nm  static walls 0.2791 Nm  L_y -0.037094 kg m2/s  mass lost 114.7194 gained 113.7280 cm3
+# snapshot run/snap_013000.bin (t=0.062330, angle 2991.85 deg)
+   13200    0.063289   8.44   2078.3371   19.6126   1528.665     -0.74285    622.33    68.73   ifc=5024
+#   rho[0.9934 1.0047]  torque rotor -0.7429 Nm  static walls 0.7521 Nm  L_y -0.037456 kg m2/s  mass lost 116.4799 gained 115.4720 cm3
+   13400    0.064248   8.57   2082.8063   19.3949   1528.671     -4.78588   4009.41    68.60   ifc=5024
+#   rho[0.9957 1.0058]  torque rotor -4.7859 Nm  static walls 2.3134 Nm  L_y -0.037766 kg m2/s  mass lost 118.2239 gained 117.2160 cm3
+# snapshot run/snap_013500.bin (t=0.064727, angle 3106.92 deg)
+   13600    0.065207   8.69   2088.5503   19.1060   1528.608     -3.98365   3337.33    68.45   ifc=5024
+#   rho[0.9911 1.0067]  torque rotor -3.9836 Nm  static walls 2.6374 Nm  L_y -0.038115 kg m2/s  mass lost 120.0324 gained 118.9440 cm3
+   13800    0.066166   8.82   2092.6175   19.1161   1528.575     -1.68876   1414.77    68.35   ifc=5024
+#   rho[0.9957 1.0141]  torque rotor -1.6888 Nm  static walls -0.2948 Nm  L_y -0.038427 kg m2/s  mass lost 121.7925 gained 120.6560 cm3
+   14000    0.067125   8.95   2100.9346   20.2239   1528.706     -2.43964   2043.83    68.21   ifc=5024
+#   rho[0.9937 1.0070]  torque rotor -2.4396 Nm  static walls 0.8042 Nm  L_y -0.038781 kg m2/s  mass lost 123.5049 gained 122.4800 cm3
+# snapshot run/snap_014000.bin (t=0.067125, angle 3221.99 deg)
+   14200    0.068084   9.08   2103.3171   19.5410   1528.754     -2.46627   2066.14    68.10   ifc=5024
+#   rho[0.9927 1.0104]  torque rotor -2.4663 Nm  static walls 0.8714 Nm  L_y -0.039086 kg m2/s  mass lost 125.2329 gained 124.2560 cm3
+   14400    0.069043   9.21   2111.3960   20.2825   1528.817     -1.63930   1373.34    67.99   ifc=5024
+#   rho[0.9922 1.0079]  torque rotor -1.6393 Nm  static walls -1.0287 Nm  L_y -0.039426 kg m2/s  mass lost 126.9613 gained 126.0320 cm3
+# snapshot run/snap_014500.bin (t=0.069522, angle 3337.06 deg)
+   14600    0.070002   9.33   2114.3341   20.4228   1528.793     -0.96023    804.44    67.90   ifc=5024
+#   rho[0.9935 1.0044]  torque rotor -0.9602 Nm  static walls 0.5770 Nm  L_y -0.039735 kg m2/s  mass lost 128.6895 gained 127.7280 cm3
+   14800    0.070960   9.46   2123.0743   18.5036   1528.743     -3.31531   2777.43    67.79   ifc=5024
+#   rho[0.9928 1.0082]  torque rotor -3.3153 Nm  static walls 0.5786 Nm  L_y -0.040063 kg m2/s  mass lost 130.5297 gained 129.5200 cm3
+   15000    0.071919   9.59   2115.2070   19.1391   1528.772     -3.17825   2662.61    67.67   ifc=5024
+#   rho[0.9961 1.0046]  torque rotor -3.1783 Nm  static walls 1.5350 Nm  L_y -0.040344 kg m2/s  mass lost 132.1940 gained 131.2160 cm3
+# snapshot run/snap_015000.bin (t=0.071919, angle 3452.13 deg)
+   15200    0.072878   9.72   2124.1158   19.7294   1528.710     -3.26127   2732.16    67.55   ifc=5024
+#   rho[0.9953 1.0090]  torque rotor -3.2613 Nm  static walls 1.7934 Nm  L_y -0.040670 kg m2/s  mass lost 134.0022 gained 132.9600 cm3
+   15400    0.073837   9.84   2129.8195   20.5317   1528.716     -3.89832   3265.85    67.43   ifc=5024
+#   rho[0.9961 1.0057]  torque rotor -3.8983 Nm  static walls 0.9877 Nm  L_y -0.040971 kg m2/s  mass lost 135.7145 gained 134.6880 cm3
+# snapshot run/snap_015500.bin (t=0.074317, angle 3567.20 deg)
+   15600    0.074796   9.97   2134.1202   20.4014   1528.689     -4.83282   4048.74    67.29   ifc=5024
+#   rho[0.9935 1.0138]  torque rotor -4.8328 Nm  static walls 1.1016 Nm  L_y -0.041295 kg m2/s  mass lost 137.5546 gained 136.5120 cm3
+   15800    0.075755  10.10   2131.6878   18.4225   1528.665     -4.84657   4060.25    67.18   ifc=5024
+#   rho[0.9959 1.0045]  torque rotor -4.8466 Nm  static walls 2.7138 Nm  L_y -0.041563 kg m2/s  mass lost 139.2670 gained 138.2080 cm3
+   16000    0.076714  10.23   2150.6854   20.4397   1528.753     -2.20652   1848.53    67.07   ifc=5024
+#   rho[0.9953 1.0046]  torque rotor -2.2065 Nm  static walls 1.8914 Nm  L_y -0.041923 kg m2/s  mass lost 140.9951 gained 140.0320 cm3
+# snapshot run/snap_016000.bin (t=0.076714, angle 3682.27 deg)
+   16200    0.077673  10.36   2153.3877   20.6493   1528.622     -1.79438   1503.26    66.99   ifc=5024
+#   rho[0.9938 1.0110]  torque rotor -1.7944 Nm  static walls 0.6172 Nm  L_y -0.042208 kg m2/s  mass lost 142.7875 gained 141.7120 cm3
+   16400    0.078632  10.48   2153.4394   18.8963   1528.717     -0.88656    742.72    66.88   ifc=5024
+#   rho[0.9945 1.0041]  torque rotor -0.8866 Nm  static walls -0.9513 Nm  L_y -0.042512 kg m2/s  mass lost 144.4836 gained 143.5200 cm3
+# snapshot run/snap_016500.bin (t=0.079111, angle 3797.34 deg)
+   16600    0.079591  10.61   2159.6261   18.5106   1528.575     -1.73926   1457.08    66.78   ifc=5024
+#   rho[0.9946 1.0149]  torque rotor -1.7393 Nm  static walls 0.1542 Nm  L_y -0.042811 kg m2/s  mass lost 146.2760 gained 145.1840 cm3
+   16800    0.080550  10.74   2163.5971   19.4851   1528.687     -3.73005   3124.88    66.68   ifc=5024
+#   rho[0.9930 1.0059]  torque rotor -3.7301 Nm  static walls 2.2661 Nm  L_y -0.043126 kg m2/s  mass lost 147.9882 gained 147.0400 cm3
+   17000    0.081509  10.87   2174.4467   20.3882   1528.530     -1.50685   1262.37    66.60   ifc=5024
+#   rho[0.9942 1.0081]  torque rotor -1.5068 Nm  static walls -0.4479 Nm  L_y -0.043425 kg m2/s  mass lost 149.7485 gained 148.6720 cm3
+# snapshot run/snap_017000.bin (t=0.081509, angle 3912.41 deg)
+   17200    0.082468  11.00   2169.9242   20.5092   1528.596     -2.32874   1950.92    66.50   ifc=5024
+#   rho[0.9931 1.0058]  torque rotor -2.3287 Nm  static walls 0.5193 Nm  L_y -0.043722 kg m2/s  mass lost 151.5088 gained 150.5280 cm3
+   17400    0.083426  11.12   2182.2022   20.1350   1528.515     -3.49476   2927.76    66.45   ifc=5024
+#   rho[0.9954 1.0149]  torque rotor -3.4948 Nm  static walls 3.8902 Nm  L_y -0.044032 kg m2/s  mass lost 153.2692 gained 152.2400 cm3
+# snapshot run/snap_017500.bin (t=0.083906, angle 4027.49 deg)
+   17600    0.084385  11.25   2176.1142   18.8632   1528.524     -2.32834   1950.58    66.38   ifc=5024
+#   rho[0.9946 1.0052]  torque rotor -2.3283 Nm  static walls 1.1854 Nm  L_y -0.044319 kg m2/s  mass lost 154.9976 gained 154.0160 cm3
+   17800    0.085344  11.38   2192.8931   18.6892   1528.424     -3.09644   2594.07    66.37   ifc=5024
+#   rho[0.9940 1.0045]  torque rotor -3.0964 Nm  static walls 1.2842 Nm  L_y -0.044618 kg m2/s  mass lost 156.7899 gained 155.7440 cm3
+   18000    0.086303  11.51   2190.7981   19.3632   1528.438     -0.81291    681.02    66.34   ifc=5024
+#   rho[0.9937 1.0077]  torque rotor -0.8129 Nm  static walls 1.2046 Nm  L_y -0.044905 kg m2/s  mass lost 158.4863 gained 157.4880 cm3
+# snapshot run/snap_018000.bin (t=0.086303, angle 4142.56 deg)
+   18200    0.087262  11.63   2202.5231   19.8272   1528.347     -4.44919   3727.34    66.31   ifc=5024
+#   rho[0.9929 1.0169]  torque rotor -4.4492 Nm  static walls 1.4321 Nm  L_y -0.045224 kg m2/s  mass lost 160.2784 gained 159.2320 cm3
+   18400    0.088221  11.76   2198.8514   18.4767   1528.368     -2.62515   2199.24    66.26   ifc=5024
+#   rho[0.9935 1.0062]  torque rotor -2.6252 Nm  static walls 0.6430 Nm  L_y -0.045496 kg m2/s  mass lost 161.9906 gained 161.0080 cm3
+# snapshot run/snap_018500.bin (t=0.088701, angle 4257.63 deg)
+   18600    0.089180  11.89   2219.4877   19.2700   1528.250     -3.48829   2922.35    66.17   ifc=5024
+#   rho[0.9908 1.0062]  torque rotor -3.4883 Nm  static walls 1.8100 Nm  L_y -0.045834 kg m2/s  mass lost 163.8148 gained 162.7520 cm3
+   18800    0.090139  12.02   2208.0131   19.6767   1528.315     -3.39803   2846.72    66.09   ifc=5024
+#   rho[0.9951 1.0052]  torque rotor -3.3980 Nm  static walls 0.5510 Nm  L_y -0.046077 kg m2/s  mass lost 165.4950 gained 164.5440 cm3
+   19000    0.091098  12.15   2222.8481   20.6408   1528.177     -3.43645   2878.92    66.02   ifc=5024
+#   rho[0.9933 1.0043]  torque rotor -3.4365 Nm  static walls 1.2220 Nm  L_y -0.046394 kg m2/s  mass lost 167.2873 gained 166.2400 cm3
+# snapshot run/snap_019000.bin (t=0.091098, angle 4372.70 deg)
+   19200    0.092057  12.27   2218.1350   19.2341   1528.202     -2.47230   2071.19    65.94   ifc=5024
+#   rho[0.9951 1.0047]  torque rotor -2.4723 Nm  static walls 0.0707 Nm  L_y -0.046662 kg m2/s  mass lost 168.9997 gained 168.0160 cm3
+   19400    0.093016  12.40   2238.5103   18.8845   1528.134     -2.66025   2228.65    65.87   ifc=5024
+#   rho[0.9940 1.0056]  torque rotor -2.6603 Nm  static walls 1.2421 Nm  L_y -0.046989 kg m2/s  mass lost 170.7760 gained 169.7600 cm3
+# snapshot run/snap_019500.bin (t=0.093495, angle 4487.77 deg)
+   19600    0.093975  12.53   2230.5912   18.3884   1528.128     -1.84588   1546.40    65.79   ifc=5024
+#   rho[0.9954 1.0067]  torque rotor -1.8459 Nm  static walls 1.1235 Nm  L_y -0.047252 kg m2/s  mass lost 172.5040 gained 171.5200 cm3
+   19800    0.094934  12.66   2245.2837   20.7344   1528.062     -3.05121   2556.17    65.71   ifc=5024
+#   rho[0.9945 1.0086]  torque rotor -3.0512 Nm  static walls 1.1539 Nm  L_y -0.047546 kg m2/s  mass lost 174.2963 gained 173.2640 cm3
+   20000    0.095893  12.79   2242.0361   18.3895   1528.119     -1.48880   1247.25    65.63   ifc=5024
+#   rho[0.9936 1.0045]  torque rotor -1.4888 Nm  static walls 2.2046 Nm  L_y -0.047809 kg m2/s  mass lost 175.9604 gained 175.0080 cm3
+# snapshot run/snap_020000.bin (t=0.095893, angle 4602.84 deg)
+   20200    0.096851  12.91   2258.3059   19.2910   1527.959     -0.24005    201.11    65.57   ifc=5024
+#   rho[0.9940 1.0077]  torque rotor -0.2401 Nm  static walls 1.1102 Nm  L_y -0.048106 kg m2/s  mass lost 177.8168 gained 176.7200 cm3
+   20400    0.097810  13.04   2256.6481   17.9794   1528.075     -1.00447    841.50    65.51   ifc=5024
+#   rho[0.9936 1.0105]  torque rotor -1.0045 Nm  static walls 0.8760 Nm  L_y -0.048385 kg m2/s  mass lost 179.4808 gained 178.5120 cm3
+# snapshot run/snap_020500.bin (t=0.098290, angle 4717.91 deg)
+   20600    0.098769  13.17   2267.7250   20.0594   1527.975     -2.40723   2016.68    65.44   ifc=5024
+#   rho[0.9935 1.0074]  torque rotor -2.4072 Nm  static walls -0.2909 Nm  L_y -0.048683 kg m2/s  mass lost 181.3211 gained 180.2400 cm3
+   20800    0.099728  13.30   2267.3209   20.5276   1528.015     -3.88081   3251.18    65.38   ifc=5024
+#   rho[0.9946 1.0047]  torque rotor -3.8808 Nm  static walls 0.9868 Nm  L_y -0.048929 kg m2/s  mass lost 183.0490 gained 182.0000 cm3
+   21000    0.100687  13.42   2280.9882   20.6250   1528.078     -0.68314    572.31    65.35   ifc=5024
+#   rho[0.9930 1.0047]  torque rotor -0.6831 Nm  static walls 3.0673 Nm  L_y -0.049254 kg m2/s  mass lost 184.7616 gained 183.7600 cm3
+# snapshot run/snap_021000.bin (t=0.100687, angle 4832.98 deg)
+   21200    0.101646  13.55   2280.1080   19.7416   1528.052     -2.95718   2477.40    65.32   ifc=5024
+#   rho[0.9924 1.0082]  torque rotor -2.9572 Nm  static walls 0.7544 Nm  L_y -0.049503 kg m2/s  mass lost 186.5375 gained 185.4880 cm3
+   21400    0.102605  13.68   2293.9369   18.4125   1528.122     -4.00172   3352.48    65.28   ifc=5024
+#   rho[0.9928 1.0077]  torque rotor -4.0017 Nm  static walls 1.9716 Nm  L_y -0.049795 kg m2/s  mass lost 188.3140 gained 187.2960 cm3
+# snapshot run/snap_021500.bin (t=0.103084, angle 4948.05 deg)
+   21600    0.103564  13.81   2293.3003   18.1929   1528.139     -2.17614   1823.08    65.22   ifc=5024
+#   rho[0.9947 1.0098]  torque rotor -2.1761 Nm  static walls 1.0227 Nm  L_y -0.050048 kg m2/s  mass lost 190.0420 gained 189.0080 cm3
+   21800    0.104523  13.94   2306.3336   19.4192   1528.202     -0.56089    469.89    65.19   ifc=5024
+#   rho[0.9936 1.0060]  torque rotor -0.5609 Nm  static walls 1.0501 Nm  L_y -0.050353 kg m2/s  mass lost 191.8023 gained 190.7840 cm3
+   22000    0.105482  14.06   2306.8536   19.1614   1528.270     -1.46422   1226.66    65.13   ifc=5024
+#   rho[0.9922 1.0126]  torque rotor -1.4642 Nm  static walls 0.4028 Nm  L_y -0.050596 kg m2/s  mass lost 193.5144 gained 192.5120 cm3
+# snapshot run/snap_022000.bin (t=0.105482, angle 5063.12 deg)
+   22200    0.106441  14.19   2309.1388   19.0516   1528.243     -6.13934   5143.28    65.09   ifc=5024
+#   rho[0.9932 1.0089]  torque rotor -6.1393 Nm  static walls 1.5470 Nm  L_y -0.050861 kg m2/s  mass lost 195.3227 gained 194.2400 cm3
+   22400    0.107400  14.32   2321.9821   20.7300   1528.264     -2.68338   2248.02    65.05   ifc=5024
+#   rho[0.9953 1.0073]  torque rotor -2.6834 Nm  static walls 1.1643 Nm  L_y -0.051130 kg m2/s  mass lost 197.0830 gained 195.9680 cm3
+# snapshot run/snap_022500.bin (t=0.107879, angle 5178.20 deg)
+   22600    0.108359  14.45   2330.1874   19.3746   1528.309     -0.30565    256.06    64.98   ifc=5024
+#   rho[0.9928 1.0064]  torque rotor -0.3057 Nm  static walls 0.6775 Nm  L_y -0.051424 kg m2/s  mass lost 198.8273 gained 197.6960 cm3
+   22800    0.109317  14.58   2332.5297   18.6935   1528.429     -3.65295   3060.29    64.90   ifc=5024
+#   rho[0.9937 1.0037]  torque rotor -3.6530 Nm  static walls 1.5304 Nm  L_y -0.051665 kg m2/s  mass lost 200.5716 gained 199.5040 cm3
+   23000    0.110276  14.70   2343.2398   19.6902   1528.565     -3.15433   2642.57    64.84   ifc=5024
+#   rho[0.9925 1.0074]  torque rotor -3.1543 Nm  static walls 1.4708 Nm  L_y -0.051958 kg m2/s  mass lost 202.2997 gained 201.3120 cm3
+# snapshot run/snap_023000.bin (t=0.110276, angle 5293.27 deg)
+   23200    0.111235  14.83   2349.2292   20.8633   1528.632     -1.57919   1322.98    64.79   ifc=5024
+#   rho[0.9941 1.0163]  torque rotor -1.5792 Nm  static walls 1.2891 Nm  L_y -0.052231 kg m2/s  mass lost 204.0281 gained 203.0560 cm3
+   23400    0.112194  14.96   2357.8548   20.2342   1528.707     -4.13389   3463.20    64.72   ifc=5024
+#   rho[0.9933 1.0079]  torque rotor -4.1339 Nm  static walls 0.6961 Nm  L_y -0.052501 kg m2/s  mass lost 205.8042 gained 204.8480 cm3
+# snapshot run/snap_023500.bin (t=0.112674, angle 5408.34 deg)
+   23600    0.113153  15.09   2355.5548   19.1686   1528.673     -3.31467   2776.89    64.65   ifc=5024
+#   rho[0.9952 1.0117]  torque rotor -3.3147 Nm  static walls 0.4510 Nm  L_y -0.052729 kg m2/s  mass lost 207.5167 gained 206.4800 cm3
+   23800    0.114112  15.21   2370.1569   19.0662   1528.723     -2.55611   2141.40    64.58   ifc=5024
+#   rho[0.9940 1.0044]  torque rotor -2.5561 Nm  static walls 1.8643 Nm  L_y -0.053020 kg m2/s  mass lost 209.3089 gained 208.2720 cm3
+   24000    0.115071  15.34   2372.5698   18.7851   1528.776     -2.86055   2396.45    64.56   ifc=5024
+#   rho[0.9928 1.0092]  torque rotor -2.8606 Nm  static walls 2.5058 Nm  L_y -0.053273 kg m2/s  mass lost 211.0215 gained 209.9840 cm3
+# snapshot run/snap_024000.bin (t=0.115071, angle 5523.41 deg)
+   24200    0.116030  15.47   2381.0843   19.1568   1528.823     -2.26981   1901.55    64.52   ifc=5024
+#   rho[0.9931 1.0048]  torque rotor -2.2698 Nm  static walls 0.8813 Nm  L_y -0.053546 kg m2/s  mass lost 212.8137 gained 211.7760 cm3
+   24400    0.116989  15.60   2380.9926   19.9915   1528.821     -1.36594   1144.33    64.48   ifc=5024
+#   rho[0.9955 1.0043]  torque rotor -1.3659 Nm  static walls 2.3402 Nm  L_y -0.053779 kg m2/s  mass lost 214.5581 gained 213.4720 cm3
+# snapshot run/snap_024500.bin (t=0.117468, angle 5638.48 deg)
+   24600    0.117948  15.73   2398.1204   19.6280   1528.964     -1.64374   1377.06    64.43   ifc=5024
+#   rho[0.9953 1.0054]  torque rotor -1.6437 Nm  static walls 2.9763 Nm  L_y -0.054082 kg m2/s  mass lost 216.3182 gained 215.3280 cm3
+   24800    0.118907  15.85   2399.7946   18.3814   1528.945     -3.76762   3156.35    64.40   ifc=5024
+#   rho[0.9934 1.0082]  torque rotor -3.7676 Nm  static walls 0.8715 Nm  L_y -0.054306 kg m2/s  mass lost 218.0944 gained 217.0400 cm3
+   25000    0.119866  15.98   2404.7968   18.1191   1529.021     -2.44465   2048.03    64.37   ifc=5024
+#   rho[0.9952 1.0068]  torque rotor -2.4447 Nm  static walls 1.4252 Nm  L_y -0.054555 kg m2/s  mass lost 219.8067 gained 218.7840 cm3
+# snapshot run/snap_025000.bin (t=0.119866, angle 5753.55 deg)
+   25200    0.120825  16.11   2415.3675   19.6631   1529.036     -1.88002   1575.00    64.33   ifc=5024
+#   rho[0.9941 1.0043]  torque rotor -1.8800 Nm  static walls 1.6647 Nm  L_y -0.054822 kg m2/s  mass lost 221.5510 gained 220.4960 cm3
+   25400    0.121784  16.24   2417.6387   19.7865   1529.161     -2.90609   2434.60    64.31   ifc=5024
+#   rho[0.9934 1.0105]  torque rotor -2.9061 Nm  static walls 1.6655 Nm  L_y -0.055082 kg m2/s  mass lost 223.2953 gained 222.3200 cm3
+# snapshot run/snap_025500.bin (t=0.122263, angle 5868.62 deg)
+   25600    0.122742  16.37   2433.0258   20.1717   1529.111     -1.47566   1236.25    64.26   ifc=5024
+#   rho[0.9914 1.0056]  torque rotor -1.4757 Nm  static walls 0.6606 Nm  L_y -0.055342 kg m2/s  mass lost 225.0556 gained 223.9840 cm3
+   25800    0.123701  16.49   2430.5552   18.8115   1529.235     -3.84357   3219.98    64.20   ifc=5024
+#   rho[0.9927 1.0045]  torque rotor -3.8436 Nm  static walls 1.2185 Nm  L_y -0.055586 kg m2/s  mass lost 226.8158 gained 225.8240 cm3
+   26000    0.124660  16.62   2445.4668   19.6947   1529.220     -3.22652   2703.04    64.15   ifc=5024
+#   rho[0.9961 1.0062]  torque rotor -3.2265 Nm  static walls 0.5153 Nm  L_y -0.055842 kg m2/s  mass lost 228.5920 gained 227.5360 cm3
+# snapshot run/snap_026000.bin (t=0.124660, angle 5983.69 deg)
+   26200    0.125619  16.75   2440.0721   20.2693   1529.287     -1.12681    943.99    64.10   ifc=5024
+#   rho[0.9933 1.0083]  torque rotor -1.1268 Nm  static walls 1.4270 Nm  L_y -0.056085 kg m2/s  mass lost 230.3203 gained 229.2800 cm3
+   26400    0.126578  16.88   2462.3490   19.3707   1529.382     -1.09336    915.97    64.04   ifc=5024
+#   rho[0.9937 1.0051]  torque rotor -1.0934 Nm  static walls 1.6035 Nm  L_y -0.056359 kg m2/s  mass lost 232.0324 gained 231.0400 cm3
+# snapshot run/snap_026500.bin (t=0.127058, angle 6098.76 deg)
+   26600    0.127537  17.00   2456.7660   19.4197   1529.417     -3.52926   2956.66    63.99   ifc=5024
+#   rho[0.9939 1.0077]  torque rotor -3.5293 Nm  static walls 1.0854 Nm  L_y -0.056584 kg m2/s  mass lost 233.8248 gained 232.8160 cm3
+   26800    0.128496  17.13   2473.2947   20.2318   1529.423     -2.57029   2153.28    63.95   ifc=5024
+#   rho[0.9932 1.0050]  torque rotor -2.5703 Nm  static walls -0.5244 Nm  L_y -0.056841 kg m2/s  mass lost 235.5848 gained 234.5280 cm3
+   27000    0.129455  17.26   2470.1368   19.8914   1529.507     -2.65828   2227.00    63.90   ifc=5024
+#   rho[0.9932 1.0073]  torque rotor -2.6583 Nm  static walls -0.2977 Nm  L_y -0.057067 kg m2/s  mass lost 237.3291 gained 236.3040 cm3
+# snapshot run/snap_027000.bin (t=0.129455, angle 6213.84 deg)
+   27200    0.130414  17.39   2493.1385   19.4748   1529.578     -2.93623   2459.85    63.85   ifc=5024
+#   rho[0.9917 1.0058]  torque rotor -2.9362 Nm  static walls 0.0150 Nm  L_y -0.057362 kg m2/s  mass lost 239.0892 gained 238.0800 cm3
+   27400    0.131373  17.52   2485.2377   18.1618   1529.634     -1.77460   1486.68    63.80   ifc=5024
+#   rho[0.9941 1.0100]  torque rotor -1.7746 Nm  static walls 0.7736 Nm  L_y -0.057577 kg m2/s  mass lost 240.7695 gained 239.7600 cm3
+# snapshot run/snap_027500.bin (t=0.131852, angle 6328.91 deg)
+   27600    0.132332  17.64   2505.7749   20.2441   1529.658     -1.03897    870.41    63.75   ifc=5024
+#   rho[0.9936 1.0052]  torque rotor -1.0390 Nm  static walls 2.9065 Nm  L_y -0.057856 kg m2/s  mass lost 242.5937 gained 241.5520 cm3
+   27800    0.133291  17.77   2503.6120   19.5704   1529.774     -1.09781    919.70    63.71   ifc=5024
+#   rho[0.9960 1.0048]  torque rotor -1.0978 Nm  static walls 0.9946 Nm  L_y -0.058078 kg m2/s  mass lost 244.2901 gained 243.3120 cm3
+   28000    0.134250  17.90   2521.3118   20.9607   1529.785     -2.81127   2355.17    63.68   ifc=5024
+#   rho[0.9938 1.0067]  torque rotor -2.8113 Nm  static walls 0.0772 Nm  L_y -0.058344 kg m2/s  mass lost 246.0981 gained 245.0720 cm3
+# snapshot run/snap_028000.bin (t=0.134250, angle 6443.98 deg)
+   28200    0.135208  18.03   2515.0737   19.7255   1529.824     -4.99954   4188.41    63.62   ifc=5024
+#   rho[0.9941 1.0068]  torque rotor -4.9995 Nm  static walls 1.2166 Nm  L_y -0.058555 kg m2/s  mass lost 247.8422 gained 246.8000 cm3
+   28400    0.136167  18.16   2533.2824   19.4862   1529.878     -2.32820   1950.47    63.57   ifc=5024
+#   rho[0.9941 1.0067]  torque rotor -2.3282 Nm  static walls 2.1527 Nm  L_y -0.058826 kg m2/s  mass lost 249.6025 gained 248.5600 cm3
+# snapshot run/snap_028500.bin (t=0.136647, angle 6559.05 deg)
+   28600    0.137126  18.28   2527.4173   18.3495   1529.970     -2.47673   2074.90    63.52   ifc=5024
+#   rho[0.9944 1.0066]  torque rotor -2.4767 Nm  static walls 1.2689 Nm  L_y -0.059034 kg m2/s  mass lost 251.2987 gained 250.3040 cm3
+   28800    0.138085  18.41   2549.1103   21.2418   1529.909     -4.53240   3797.05    63.46   ifc=5024
+#   rho[0.9931 1.0071]  torque rotor -4.5324 Nm  static walls 1.6482 Nm  L_y -0.059292 kg m2/s  mass lost 253.1550 gained 252.0480 cm3
+   29000    0.139044  18.54   2542.7532   18.5566   1530.113     -4.80550   4025.85    63.41   ifc=5024
+#   rho[0.9925 1.0093]  torque rotor -4.8055 Nm  static walls -1.1844 Nm  L_y -0.059510 kg m2/s  mass lost 254.7871 gained 253.8400 cm3
+# snapshot run/snap_029000.bin (t=0.139044, angle 6674.12 deg)
+   29200    0.140003  18.67   2556.3206   19.7422   1529.998     -3.39737   2846.17    63.38   ifc=5024
+#   rho[0.9938 1.0049]  torque rotor -3.3974 Nm  static walls -0.3224 Nm  L_y -0.059741 kg m2/s  mass lost 256.6594 gained 255.5520 cm3
+   29400    0.140962  18.79   2558.7218   18.5794   1530.129     -3.45667   2895.85    63.33   ifc=5024
+#   rho[0.9943 1.0117]  torque rotor -3.4567 Nm  static walls 1.2254 Nm  L_y -0.059974 kg m2/s  mass lost 258.3235 gained 257.3120 cm3
+# snapshot run/snap_029500.bin (t=0.141441, angle 6789.19 deg)
+   29600    0.141921  18.92   2571.3817   19.7202   1530.127     -1.69236   1417.79    63.30   ifc=5024
+#   rho[0.9921 1.0100]  torque rotor -1.6924 Nm  static walls 0.3503 Nm  L_y -0.060235 kg m2/s  mass lost 260.0998 gained 259.0560 cm3
+   29800    0.142880  19.05   2568.4967   19.7144   1530.133     -3.79900   3182.64    63.29   ifc=5024
+#   rho[0.9940 1.0101]  torque rotor -3.7990 Nm  static walls 1.6181 Nm  L_y -0.060435 kg m2/s  mass lost 261.8599 gained 260.8000 cm3
+   30000    0.143839  19.18   2584.5117   20.2260   1530.170     -4.22692   3541.13    63.24   ifc=5024
+#   rho[0.9926 1.0073]  torque rotor -4.2269 Nm  static walls 1.0217 Nm  L_y -0.060675 kg m2/s  mass lost 263.6364 gained 262.5920 cm3
+# snapshot run/snap_030000.bin (t=0.143839, angle 6904.26 deg)
+# snapshot run/snap_030025.bin (t=0.143959, angle 6910.01 deg)
+# snapshot run/snap_030050.bin (t=0.144079, angle 6915.77 deg)
+# snapshot run/snap_030075.bin (t=0.144198, angle 6921.52 deg)
+# snapshot run/snap_030100.bin (t=0.144318, angle 6927.28 deg)
+# snapshot run/snap_030125.bin (t=0.144438, angle 6933.03 deg)
+# snapshot run/snap_030150.bin (t=0.144558, angle 6938.78 deg)
+# snapshot run/snap_030175.bin (t=0.144678, angle 6944.54 deg)
+   30200    0.144798  19.31   2585.3358   20.4091   1530.198     -3.53916   2964.96    63.20   ifc=5024
+#   rho[0.9959 1.0035]  torque rotor -3.5392 Nm  static walls 1.7089 Nm  L_y -0.060895 kg m2/s  mass lost 265.3326 gained 264.3040 cm3
+# snapshot run/snap_030200.bin (t=0.144798, angle 6950.29 deg)
+# snapshot run/snap_030225.bin (t=0.144918, angle 6956.04 deg)
+# snapshot run/snap_030250.bin (t=0.145037, angle 6961.80 deg)
+# snapshot run/snap_030275.bin (t=0.145157, angle 6967.55 deg)
+# snapshot run/snap_030300.bin (t=0.145277, angle 6973.30 deg)
+# snapshot run/snap_030325.bin (t=0.145397, angle 6979.06 deg)
+# snapshot run/snap_030350.bin (t=0.145517, angle 6984.81 deg)
+# snapshot run/snap_030375.bin (t=0.145637, angle 6990.56 deg)
+   30400    0.145757  19.43   2598.9495   19.0744   1530.209     -2.53885   2126.94    63.19   ifc=5024
+#   rho[0.9941 1.0065]  torque rotor -2.5388 Nm  static walls 2.4977 Nm  L_y -0.061134 kg m2/s  mass lost 267.1251 gained 266.0960 cm3
+# snapshot run/snap_030400.bin (t=0.145757, angle 6996.32 deg)
+# snapshot run/snap_030425.bin (t=0.145877, angle 7002.07 deg)
+# snapshot run/snap_030450.bin (t=0.145996, angle 7007.83 deg)
+# snapshot run/snap_030475.bin (t=0.146116, angle 7013.58 deg)
+# snapshot run/snap_030500.bin (t=0.146236, angle 7019.33 deg)
+# snapshot run/snap_030525.bin (t=0.146356, angle 7025.09 deg)
+# snapshot run/snap_030550.bin (t=0.146476, angle 7030.84 deg)
+# snapshot run/snap_030575.bin (t=0.146596, angle 7036.59 deg)
+   30600    0.146716  19.56   2598.3870   19.5854   1530.245     -1.52787   1279.99    63.17   ifc=5024
+#   rho[0.9943 1.0040]  torque rotor -1.5279 Nm  static walls -0.1467 Nm  L_y -0.061335 kg m2/s  mass lost 268.8372 gained 267.8400 cm3
+# snapshot run/snap_030600.bin (t=0.146716, angle 7042.35 deg)
+# snapshot run/snap_030625.bin (t=0.146835, angle 7048.10 deg)
+# snapshot run/snap_030650.bin (t=0.146955, angle 7053.85 deg)
+# snapshot run/snap_030675.bin (t=0.147075, angle 7059.61 deg)
+# snapshot run/snap_030700.bin (t=0.147195, angle 7065.36 deg)
+# snapshot run/snap_030725.bin (t=0.147315, angle 7071.11 deg)
+# snapshot run/snap_030750.bin (t=0.147435, angle 7076.87 deg)
+# snapshot run/snap_030775.bin (t=0.147555, angle 7082.62 deg)
+   30800    0.147674  19.69   2601.6577   18.9792   1530.205     -2.21677   1857.12    63.14   ifc=5024
+#   rho[0.9934 1.0041]  torque rotor -2.2168 Nm  static walls 0.7747 Nm  L_y -0.061535 kg m2/s  mass lost 270.5975 gained 269.5520 cm3
+# snapshot run/snap_030800.bin (t=0.147674, angle 7088.37 deg)
+# snapshot run/snap_030825.bin (t=0.147794, angle 7094.13 deg)
+# snapshot run/snap_030850.bin (t=0.147914, angle 7099.88 deg)
+# snapshot run/snap_030875.bin (t=0.148034, angle 7105.64 deg)
+# snapshot run/snap_030900.bin (t=0.148154, angle 7111.39 deg)
+# snapshot run/snap_030925.bin (t=0.148274, angle 7117.14 deg)
+# snapshot run/snap_030950.bin (t=0.148394, angle 7122.90 deg)
+# snapshot run/snap_030975.bin (t=0.148514, angle 7128.65 deg)
+   31000    0.148633  19.82   2608.6912   19.7875   1530.176     -5.61531   4704.27    63.13   ifc=5024
+#   rho[0.9959 1.0125]  torque rotor -5.6153 Nm  static walls 0.3801 Nm  L_y -0.061737 kg m2/s  mass lost 272.3736 gained 271.2960 cm3
+# snapshot run/snap_031000.bin (t=0.148633, angle 7134.40 deg)
+# snapshot run/snap_031025.bin (t=0.148753, angle 7140.16 deg)
+# snapshot run/snap_031050.bin (t=0.148873, angle 7145.91 deg)
+# snapshot run/snap_031075.bin (t=0.148993, angle 7151.66 deg)
+# snapshot run/snap_031100.bin (t=0.149113, angle 7157.42 deg)
+# snapshot run/snap_031125.bin (t=0.149233, angle 7163.17 deg)
+# snapshot run/snap_031150.bin (t=0.149353, angle 7168.92 deg)
+# snapshot run/snap_031175.bin (t=0.149472, angle 7174.68 deg)
+   31200    0.149592  19.95   2618.7195   20.8360   1530.119     -3.40539   2852.89    63.12   ifc=5024
+#   rho[0.9939 1.0101]  torque rotor -3.4054 Nm  static walls 0.4327 Nm  L_y -0.061960 kg m2/s  mass lost 274.1660 gained 273.0240 cm3
+# snapshot run/snap_031200.bin (t=0.149592, angle 7180.43 deg)
+# snapshot run/snap_031225.bin (t=0.149712, angle 7186.19 deg)
+# snapshot run/snap_031250.bin (t=0.149832, angle 7191.94 deg)
+# snapshot run/snap_031275.bin (t=0.149952, angle 7197.69 deg)
+# snapshot run/snap_031300.bin (t=0.150072, angle 7203.45 deg)
+# snapshot run/snap_031325.bin (t=0.150192, angle 7209.20 deg)
+# snapshot run/snap_031350.bin (t=0.150312, angle 7214.95 deg)
+# snapshot run/snap_031375.bin (t=0.150431, angle 7220.71 deg)
+   31400    0.150551  20.07   2619.7938   18.7826   1530.132     -0.79199    663.50    63.10   ifc=5024
+#   rho[0.9950 1.0064]  torque rotor -0.7920 Nm  static walls 2.4897 Nm  L_y -0.062157 kg m2/s  mass lost 275.8942 gained 274.7680 cm3
+# snapshot run/snap_031400.bin (t=0.150551, angle 7226.46 deg)
+# snapshot run/snap_031425.bin (t=0.150671, angle 7232.21 deg)
+# snapshot run/snap_031450.bin (t=0.150791, angle 7237.97 deg)
+# snapshot run/snap_031475.bin (t=0.150911, angle 7243.72 deg)
+# saved run/prod.state (t=0.151031 s)
+# done: 63.083 ms/step, mass lost 276.7425 cm3 gained 275.7280 cm3
