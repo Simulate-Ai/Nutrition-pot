@@ -7,11 +7,13 @@
 | 交付物 | 位置 |
 |---|---|
 | 仿真报告（PDF，7 页，中文） | `results/report.pdf` |
+| 自由液面补充页（PDF，1 页，追加于报告之外） | `results/report_addendum_free_surface.pdf` |
 | 仿真动画（MP4，15 s，12 fps） | `results/blender_8000rpm.mp4` |
 | 报告插图 | `results/figures/fig_*.png` |
 | 计算日志（含每 200 步的扭矩/动能） | `results/run.log` |
 | 扭矩/动能时间序列（t, rev, KE, umax, vol, torque, power） | `results/torque.csv` |
 | 定量结果摘要 | `results/summary.json` |
+| 自由液面验证与"液面为何几乎不变"的分析 | `VALIDATION.md` |
 
 ## 主要结论（详见报告）
 
@@ -20,6 +22,8 @@
   单位体积功率 1.45 kW/L。
 - 杯壁 4 条竖筋把刀片层以上的周向平均速度抑制到 0.4–1.3 m/s（1.7%–5% 刀尖速度），
   自由液面起伏 ≤ 1.2 mm，不会出现无挡板容器中的剧烈抛物面/空心涡。
+  注意：按实测周向速度估计，液面**平衡**抬升量级为 5–9 mm，而 0.15 s（20 转）内只长到
+  0.41 mm，液面仍在缓慢抬升中；详见 `VALIDATION.md` 与报告补充页。
 - 平均刀片扭矩 2.64 N·m，功率 2.21 kW，功率数 Np ≈ 1.22；考虑网格分辨率，建议按 1.5–3 kW 使用
   （不确定度 −30%/+40%）。
 
@@ -51,6 +55,11 @@ python3 ../tools/prep_blender.py 2.0 case.bin
 python3 ../post/summary.py 12      # 扭矩统计 + 能量收支
 python3 ../post/render_all.py      # 逐帧渲染，再用 ffmpeg 合成 MP4
 python3 ../finalize_report.py      # 生成报告插图并编译 PDF
+python3 ../post/mk_addendum.py     # 自由液面补充页（需 pymupdf）
+
+# 5) 自由液面验证算例（封闭方盒，与生产算例同样的 Δx/Δt）
+python3 ../tools/mk_valbox.py /tmp/box.bin
+./fslbm /tmp/box.bin steps=20000 log=20000 blade=0 g=9.81 name=/tmp/box snap=20000
 ```
 
 > 说明：`tools/` 与 `post/` 中的脚本以 `/home/user/work` 作为工作目录前缀
@@ -63,3 +72,7 @@ python3 ../finalize_report.py      # 生成报告插图并编译 PDF
 - 2 mm 网格远大于边界层厚度（约 20 µm）与 Kolmogorov 尺度（约 5 µm），属于粗网格大涡模拟：
   大尺度流态、循环结构与液面形态可靠，扭矩/功率/湍流统计量为量级估计（−30%/+40%）。
 - 模拟 0.150 s（20 转），液体整体旋流与液面仍在缓慢调整中，未达到完全稳态。
+- 自由液面：三态界面模型要求液面缓变（相邻列高差 ≪ 1 格），不能处理陡变/破碎液面；
+  均匀体积力不会使水平液面变形（封闭方盒验证：g = +9.81/−9.81/0 三种取值下液面高度差
+  0.006 mm）。因此本算例中"液面几乎不变"是**流场尚未发展 + 网格分辨率**的叠加结果，
+  而不是液面被数值方法"按住"。验证过程与数据见 `VALIDATION.md`。

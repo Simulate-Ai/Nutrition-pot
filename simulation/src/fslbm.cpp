@@ -351,7 +351,8 @@ static void collide() {
       double ux = UX[c], uy = UY[c], uz = UZ[c], om = OMG[c];
       for (int d = 0; d < 27; d++) {
         float v = F[d*NN+c];
-        F[d*NN+c] = (float)(v - om*(v - feq(d, r, ux, uy, uz)) + 3.0*WT[d]*r*EY[d]*GLAT);
+        // body force g points along -y (gravity down): F_i = -3 w_i rho (e_i . g_f) with g_f = GLAT * y_hat
+        F[d*NN+c] = (float)(v - om*(v - feq(d, r, ux, uy, uz)) - 3.0*WT[d]*r*EY[d]*GLAT);
       }
     }
   }
